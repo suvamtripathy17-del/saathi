@@ -3,6 +3,7 @@
 <title>Saathi365 app prototype</title>
 <meta name="description" content="Clickable prototype of a diabetes care app for the Saathi Care case. All people and readings are made up.">
 <meta property="og:title" content="Saathi365 app prototype"><meta property="og:description" content="Clickable prototype of a diabetes care app for the Saathi Care case. All people and readings are made up.">
+<meta property="og:image" content="https://suvamtripathy17-del.github.io/saathi/og.png"><meta property="og:url" content="https://suvamtripathy17-del.github.io/saathi/"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0c2340">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -158,6 +159,7 @@ details[open] summary::after{transform:rotate(225deg);margin-top:4px}
 .veil{position:absolute;inset:0;background:rgb(8 26 54/.55);animation:fade var(--short)}@keyframes fade{from{opacity:0}}
 .pop{position:relative;background:var(--paper);border-radius:28px 28px 0 0;padding:22px 20px 24px;max-height:92%;overflow:auto;animation:up var(--long) var(--out)}@keyframes up{from{transform:translateY(60px);opacity:0}}
 .pop h2{font-size:1.6em;padding-right:52px}.x{position:absolute;right:12px;top:12px;width:44px;height:44px;border-radius:50%;background:var(--mist);display:grid;place-items:center;z-index:2}.x svg{width:18px;height:18px}
+.mdl{display:grid;grid-template-columns:5.2em 1fr;gap:10px 12px;margin:16px 0 18px}.mdl dt{font-weight:700;color:var(--near-2)}.mdl dd{margin:0}.pulse{animation:pulse 1.8s ease-out infinite;transform-box:fill-box;transform-origin:center}@keyframes pulse{to{transform:scale(1.9);opacity:0}}
 .pop .fig{position:relative;margin:14px -20px 0;background:linear-gradient(var(--sky-2),var(--sky-3))}
 .opts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0}.opts button{min-height:52px;border-radius:14px;background:var(--mist);font-weight:700;font-size:.94em;line-height:1.15;padding:6px}.opts [aria-pressed=true]{background:var(--ink);color:var(--paper)}
 .walk{position:absolute;inset:0;background:linear-gradient(var(--night-1),var(--night-2) 60%,var(--night-3));color:var(--paper);display:grid;grid-template-rows:auto 1fr auto;animation:fade var(--short)}
@@ -215,5 +217,5 @@ details[open] summary::after{transform:rotate(225deg);margin-top:4px}
 @media(max-width:480px){.hero.tall{height:max(27.7em,122vw)}.hero{height:max(25.2em,111vw)}}
 @media(max-width:380px){.app{font-size:16px}}
 </style>
-<script src="app.js"></script>
+<script src="app.js?v=3"></script>
 </body></html>
