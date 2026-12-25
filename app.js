@@ -232,6 +232,6 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-a],[data-t
 document.addEventListener('keydown',e=>{if(e.key=='Escape'&&S.over){S.over=null;clearInterval(wk);paint()}if(e.key=='Enter'&&(e.target.id=='pre'||e.target.id=='post')){save();paint()}});
 /* Start */
 const nav=document.createElement('div');nav.className='mbar';nav.innerHTML='<span class="brand">'+MARK.replace('34','24').replace('39','28')+'Saathi365</span><button data-a="story">Guide</button><button data-a="auto">Play</button>';$('#stage').prepend(nav);
-function start(){S.log=[];ev('card_built',{type:'answer',evidence_n:8,gap:17,passed:true});const h=location.hash.slice(1);S.who='das';S.tab='today';if(h=='son')S.who='son';else if(h=='coordinator')S.who='asha';else if(h=='family')S.tab='people';else if(h=='book'||h=='year')S.tab=h;if(S.tab=='today'&&S.who=='das')goDay(0);else paint(true)}
+function start(){S.log=[];ev('card_built',{type:'answer',evidence_n:8,gap:17,passed:true});const h=location.hash.slice(1);S.who='das';S.tab='today';if(h=='son'){S.who='son';S.move[0]=true}else if(h=='coordinator')S.who='asha';else if(h=='family')S.tab='people';else if(h=='book'||h=='year')S.tab=h;if(S.tab=='today'&&S.who=='das')goDay(0);else paint(true)}
 addEventListener('hashchange',start);start();window.__t={BOOK,need,verdict,get S(){return S}};
 }
